@@ -1,40 +1,40 @@
 {
-  "last_updated": "2026-12-08 07:15 UTC",
+  "last_updated": "2026-12-09 06:03 UTC",
   "is_sample_data": false,
   "portfolio": {
-    "total_value": 5984.69,
+    "total_value": 5973.36,
     "total_cost_basis": 6365.03,
-    "total_return_dollar": -380.34,
-    "total_return_pct": -5.98,
-    "cagr": -4.87,
-    "annualised_return": -3.82,
-    "annualised_volatility": 26.34,
-    "sharpe_ratio": -0.308,
-    "sortino_ratio": -0.307,
+    "total_return_dollar": -391.67,
+    "total_return_pct": -6.15,
+    "cagr": -5.02,
+    "annualised_return": -3.98,
+    "annualised_volatility": 26.3,
+    "sharpe_ratio": -0.315,
+    "sortino_ratio": -0.315,
     "max_drawdown": -26.7,
     "max_drawdown_peak_date": "2026-10-05",
     "max_drawdown_trough_date": "2026-11-20",
-    "beta": 1.4373,
-    "alpha": -12.62,
-    "r_squared": 0.6689,
-    "correlation_to_benchmark": 0.8179,
-    "treynor_ratio": -0.0565,
-    "tracking_error": 16.52,
-    "information_ratio": -0.681,
-    "var_95_historical_dollar": 147.91,
-    "var_95_historical_pct": -2.471,
-    "var_95_parametric_dollar": 164.27,
-    "var_95_parametric_pct": -2.745,
+    "beta": 1.436,
+    "alpha": -13.33,
+    "r_squared": 0.6681,
+    "correlation_to_benchmark": 0.8174,
+    "treynor_ratio": -0.0576,
+    "tracking_error": 16.49,
+    "information_ratio": -0.7153,
+    "var_95_historical_dollar": 147.37,
+    "var_95_historical_pct": -2.467,
+    "var_95_parametric_dollar": 163.69,
+    "var_95_parametric_pct": -2.74,
     "risk_free_rate": 4.3,
     "benchmark": "SPY",
     "realised_pl": 0.0,
-    "unrealised_pl": -380.34,
+    "unrealised_pl": -391.67,
     "dividends_received": 0.0,
     "fees_paid": 0.0,
-    "total_pl": -380.34,
+    "total_pl": -391.67,
     "net_contributed": 6365.03,
-    "time_weighted_return": -7.46,
-    "money_weighted_return": -5.19,
+    "time_weighted_return": -7.64,
+    "money_weighted_return": -5.34,
     "sell_method": "fifo",
     "transaction_count": 11,
     "first_transaction": "2025-01-24",
@@ -44,175 +44,175 @@
     {
       "ticker": "FTEC",
       "shares": 3.4545,
-      "latest_price": 245.77,
+      "latest_price": 249.29,
       "cost_basis_per_share": 217.7323,
       "cost_basis_total": 752.16,
-      "market_value": 849.01,
-      "unrealized_gl_dollar": 96.86,
-      "unrealized_gl_pct": 12.88,
-      "weight_pct": 14.19
+      "market_value": 861.17,
+      "unrealized_gl_dollar": 109.02,
+      "unrealized_gl_pct": 14.49,
+      "weight_pct": 14.42
     },
     {
       "ticker": "MNST",
       "shares": 36.327,
-      "latest_price": 45.19,
+      "latest_price": 43.91,
       "cost_basis_per_share": 38.335,
       "cost_basis_total": 1392.6,
-      "market_value": 1641.62,
-      "unrealized_gl_dollar": 249.02,
-      "unrealized_gl_pct": 17.88,
-      "weight_pct": 27.43
+      "market_value": 1595.12,
+      "unrealized_gl_dollar": 202.52,
+      "unrealized_gl_pct": 14.54,
+      "weight_pct": 26.7
     },
     {
       "ticker": "NVDA",
       "shares": 7.5763,
-      "latest_price": 130.87,
+      "latest_price": 129.86,
       "cost_basis_per_share": 187.5653,
       "cost_basis_total": 1421.05,
-      "market_value": 991.51,
-      "unrealized_gl_dollar": -429.54,
-      "unrealized_gl_pct": -30.23,
-      "weight_pct": 16.57
+      "market_value": 983.86,
+      "unrealized_gl_dollar": -437.19,
+      "unrealized_gl_pct": -30.77,
+      "weight_pct": 16.47
     },
     {
       "ticker": "SKHY",
       "shares": 7.75,
-      "latest_price": 124.67,
+      "latest_price": 127.75,
       "cost_basis_per_share": 154.1239,
       "cost_basis_total": 1194.46,
-      "market_value": 966.19,
-      "unrealized_gl_dollar": -228.27,
-      "unrealized_gl_pct": -19.11,
-      "weight_pct": 16.14
+      "market_value": 990.06,
+      "unrealized_gl_dollar": -204.4,
+      "unrealized_gl_pct": -17.11,
+      "weight_pct": 16.57
     },
     {
       "ticker": "UUUU",
       "shares": 9.1611,
-      "latest_price": 5.62,
+      "latest_price": 5.63,
       "cost_basis_per_share": 21.8315,
       "cost_basis_total": 200.0,
-      "market_value": 51.49,
-      "unrealized_gl_dollar": -148.52,
-      "unrealized_gl_pct": -74.26,
+      "market_value": 51.58,
+      "unrealized_gl_dollar": -148.42,
+      "unrealized_gl_pct": -74.21,
       "weight_pct": 0.86
     },
     {
       "ticker": "VOO",
       "shares": 2.24,
-      "latest_price": 662.89,
+      "latest_price": 665.88,
       "cost_basis_per_share": 627.13,
       "cost_basis_total": 1404.77,
-      "market_value": 1484.87,
-      "unrealized_gl_dollar": 80.1,
-      "unrealized_gl_pct": 5.7,
-      "weight_pct": 24.81
+      "market_value": 1491.57,
+      "unrealized_gl_dollar": 86.8,
+      "unrealized_gl_pct": 6.18,
+      "weight_pct": 24.97
     }
   ],
   "risk_contribution": {
-    "FTEC": 12.23,
-    "MNST": 2.57,
-    "NVDA": 23.93,
-    "SKHY": 50.55,
+    "FTEC": 12.31,
+    "MNST": 2.23,
+    "NVDA": 23.51,
+    "SKHY": 51.3,
     "UUUU": 1.12,
-    "VOO": 9.59
+    "VOO": 9.53
   },
   "matrices": {
     "covariance": {
       "FTEC": {
-        "FTEC": 0.084312,
-        "MNST": -0.003027,
-        "NVDA": 0.116041,
-        "SKHY": 0.266712,
-        "UUUU": 0.134783,
-        "VOO": 0.038447
+        "FTEC": 0.08418,
+        "MNST": -0.003398,
+        "NVDA": 0.115523,
+        "SKHY": 0.265089,
+        "UUUU": 0.134339,
+        "VOO": 0.038358
       },
       "MNST": {
-        "FTEC": -0.003027,
-        "MNST": 0.071315,
-        "NVDA": -0.019511,
-        "SKHY": -0.046975,
-        "UUUU": -0.019987,
-        "VOO": 0.003988
+        "FTEC": -0.003398,
+        "MNST": 0.071858,
+        "NVDA": -0.019255,
+        "SKHY": -0.048218,
+        "UUUU": -0.020034,
+        "VOO": 0.003857
       },
       "NVDA": {
-        "FTEC": 0.116041,
-        "MNST": -0.019511,
-        "NVDA": 0.271608,
-        "SKHY": 0.435163,
-        "UUUU": 0.164848,
-        "VOO": 0.052878
+        "FTEC": 0.115523,
+        "MNST": -0.019255,
+        "NVDA": 0.27064,
+        "SKHY": 0.430731,
+        "UUUU": 0.164208,
+        "VOO": 0.052655
       },
       "SKHY": {
-        "FTEC": 0.266712,
-        "MNST": -0.046975,
-        "NVDA": 0.435163,
-        "SKHY": 1.113692,
-        "UUUU": 0.397003,
-        "VOO": 0.101529
+        "FTEC": 0.265089,
+        "MNST": -0.048218,
+        "NVDA": 0.430731,
+        "SKHY": 1.104538,
+        "UUUU": 0.393749,
+        "VOO": 0.100851
       },
       "UUUU": {
-        "FTEC": 0.134783,
-        "MNST": -0.019987,
-        "NVDA": 0.164848,
-        "SKHY": 0.397003,
-        "UUUU": 0.699216,
-        "VOO": 0.064919
+        "FTEC": 0.134339,
+        "MNST": -0.020034,
+        "NVDA": 0.164208,
+        "SKHY": 0.393749,
+        "UUUU": 0.696635,
+        "VOO": 0.064695
       },
       "VOO": {
-        "FTEC": 0.038447,
-        "MNST": 0.003988,
-        "NVDA": 0.052878,
-        "SKHY": 0.101529,
-        "UUUU": 0.064919,
-        "VOO": 0.021957
+        "FTEC": 0.038358,
+        "MNST": 0.003857,
+        "NVDA": 0.052655,
+        "SKHY": 0.100851,
+        "UUUU": 0.064695,
+        "VOO": 0.021892
       }
     },
     "correlation": {
       "FTEC": {
         "FTEC": 1.0,
-        "MNST": -0.039,
-        "NVDA": 0.7668,
-        "SKHY": 0.7505,
-        "UUUU": 0.5551,
-        "VOO": 0.8936
+        "MNST": -0.0437,
+        "NVDA": 0.7654,
+        "SKHY": 0.7508,
+        "UUUU": 0.5547,
+        "VOO": 0.8935
       },
       "MNST": {
-        "FTEC": -0.039,
+        "FTEC": -0.0437,
         "MNST": 1.0,
-        "NVDA": -0.1402,
-        "SKHY": -0.1682,
+        "NVDA": -0.1381,
+        "SKHY": -0.1719,
         "UUUU": -0.0895,
-        "VOO": 0.1008
+        "VOO": 0.0973
       },
       "NVDA": {
-        "FTEC": 0.7668,
-        "MNST": -0.1402,
+        "FTEC": 0.7654,
+        "MNST": -0.1381,
         "NVDA": 1.0,
-        "SKHY": 0.5912,
-        "UUUU": 0.3783,
-        "VOO": 0.6847
+        "SKHY": 0.5904,
+        "UUUU": 0.3782,
+        "VOO": 0.6841
       },
       "SKHY": {
-        "FTEC": 0.7505,
-        "MNST": -0.1682,
-        "NVDA": 0.5912,
+        "FTEC": 0.7508,
+        "MNST": -0.1719,
+        "NVDA": 0.5904,
         "SKHY": 1.0,
-        "UUUU": 0.5228,
-        "VOO": 0.5709
+        "UUUU": 0.5231,
+        "VOO": 0.5716
       },
       "UUUU": {
-        "FTEC": 0.5551,
+        "FTEC": 0.5547,
         "MNST": -0.0895,
-        "NVDA": 0.3783,
-        "SKHY": 0.5228,
+        "NVDA": 0.3782,
+        "SKHY": 0.5231,
         "UUUU": 1.0,
         "VOO": 0.5239
       },
       "VOO": {
-        "FTEC": 0.8936,
-        "MNST": 0.1008,
-        "NVDA": 0.6847,
-        "SKHY": 0.5709,
+        "FTEC": 0.8935,
+        "MNST": 0.0973,
+        "NVDA": 0.6841,
+        "SKHY": 0.5716,
         "UUUU": 0.5239,
         "VOO": 1.0
       }
@@ -1563,6 +1563,11 @@
       "date": "2026-12-07",
       "portfolio": 94.83,
       "SPY": 106.97
+    },
+    {
+      "date": "2026-12-08",
+      "portfolio": 94.65,
+      "SPY": 107.45
     }
   ]
 }
