@@ -1,40 +1,40 @@
 {
-  "last_updated": "2026-12-31 01:53 UTC",
+  "last_updated": "2027-01-01 02:04 UTC",
   "is_sample_data": false,
   "portfolio": {
-    "total_value": 5979.21,
+    "total_value": 5930.76,
     "total_cost_basis": 6365.03,
-    "total_return_dollar": -385.83,
-    "total_return_pct": -6.06,
-    "cagr": 0.29,
-    "annualised_return": 4.91,
+    "total_return_dollar": -434.27,
+    "total_return_pct": -6.82,
+    "cagr": -0.28,
+    "annualised_return": 2.67,
     "annualised_volatility": 26.38,
-    "sharpe_ratio": 0.023,
-    "sortino_ratio": 0.024,
+    "sharpe_ratio": -0.062,
+    "sortino_ratio": -0.063,
     "max_drawdown": -26.71,
     "max_drawdown_peak_date": "2026-10-05",
     "max_drawdown_trough_date": "2026-11-20",
-    "beta": 1.4285,
-    "alpha": -7.36,
-    "r_squared": 0.7,
-    "correlation_to_benchmark": 0.8366,
-    "treynor_ratio": 0.0043,
-    "tracking_error": 15.89,
-    "information_ratio": -0.3128,
-    "var_95_historical_dollar": 139.22,
+    "beta": 1.4272,
+    "alpha": -8.14,
+    "r_squared": 0.7012,
+    "correlation_to_benchmark": 0.8374,
+    "treynor_ratio": -0.0114,
+    "tracking_error": 15.86,
+    "information_ratio": -0.3902,
+    "var_95_historical_dollar": 138.09,
     "var_95_historical_pct": -2.328,
-    "var_95_parametric_dollar": 162.26,
-    "var_95_parametric_pct": -2.714,
+    "var_95_parametric_dollar": 161.45,
+    "var_95_parametric_pct": -2.722,
     "risk_free_rate": 4.3,
     "benchmark": "SPY",
     "realised_pl": 0.0,
-    "unrealised_pl": -385.83,
+    "unrealised_pl": -434.27,
     "dividends_received": 0.0,
     "fees_paid": 0.0,
-    "total_pl": -385.83,
+    "total_pl": -434.27,
     "net_contributed": 6365.03,
-    "time_weighted_return": 1.57,
-    "money_weighted_return": -5.01,
+    "time_weighted_return": -0.83,
+    "money_weighted_return": -5.64,
     "sell_method": "fifo",
     "transaction_count": 11,
     "first_transaction": "2025-01-24",
@@ -44,1530 +44,1530 @@
     {
       "ticker": "FTEC",
       "shares": 3.4545,
-      "latest_price": 256.11,
+      "latest_price": 252.81,
       "cost_basis_per_share": 217.7323,
       "cost_basis_total": 752.16,
-      "market_value": 884.73,
-      "unrealized_gl_dollar": 132.58,
-      "unrealized_gl_pct": 17.63,
-      "weight_pct": 14.8
+      "market_value": 873.33,
+      "unrealized_gl_dollar": 121.18,
+      "unrealized_gl_pct": 16.11,
+      "weight_pct": 14.73
     },
     {
       "ticker": "MNST",
       "shares": 36.327,
-      "latest_price": 43.93,
+      "latest_price": 43.85,
       "cost_basis_per_share": 38.335,
       "cost_basis_total": 1392.6,
-      "market_value": 1595.85,
-      "unrealized_gl_dollar": 203.25,
-      "unrealized_gl_pct": 14.6,
-      "weight_pct": 26.69
+      "market_value": 1592.94,
+      "unrealized_gl_dollar": 200.34,
+      "unrealized_gl_pct": 14.39,
+      "weight_pct": 26.86
     },
     {
       "ticker": "NVDA",
       "shares": 7.5763,
-      "latest_price": 136.67,
+      "latest_price": 134.85,
       "cost_basis_per_share": 187.5653,
       "cost_basis_total": 1421.05,
-      "market_value": 1035.45,
-      "unrealized_gl_dollar": -385.6,
-      "unrealized_gl_pct": -27.13,
-      "weight_pct": 17.32
+      "market_value": 1021.66,
+      "unrealized_gl_dollar": -399.39,
+      "unrealized_gl_pct": -28.11,
+      "weight_pct": 17.23
     },
     {
       "ticker": "SKHY",
       "shares": 7.75,
-      "latest_price": 116.08,
+      "latest_price": 115.24,
       "cost_basis_per_share": 154.1239,
       "cost_basis_total": 1194.46,
-      "market_value": 899.62,
-      "unrealized_gl_dollar": -294.84,
-      "unrealized_gl_pct": -24.68,
-      "weight_pct": 15.05
+      "market_value": 893.11,
+      "unrealized_gl_dollar": -301.35,
+      "unrealized_gl_pct": -25.23,
+      "weight_pct": 15.06
     },
     {
       "ticker": "UUUU",
       "shares": 9.1611,
-      "latest_price": 6.64,
+      "latest_price": 6.56,
       "cost_basis_per_share": 21.8315,
       "cost_basis_total": 200.0,
-      "market_value": 60.83,
-      "unrealized_gl_dollar": -139.17,
-      "unrealized_gl_pct": -69.59,
-      "weight_pct": 1.02
+      "market_value": 60.1,
+      "unrealized_gl_dollar": -139.9,
+      "unrealized_gl_pct": -69.95,
+      "weight_pct": 1.01
     },
     {
       "ticker": "VOO",
       "shares": 2.24,
-      "latest_price": 670.86,
+      "latest_price": 665.01,
       "cost_basis_per_share": 627.13,
       "cost_basis_total": 1404.77,
-      "market_value": 1502.73,
-      "unrealized_gl_dollar": 97.96,
-      "unrealized_gl_pct": 6.97,
-      "weight_pct": 25.13
+      "market_value": 1489.62,
+      "unrealized_gl_dollar": 84.85,
+      "unrealized_gl_pct": 6.04,
+      "weight_pct": 25.12
     }
   ],
   "risk_contribution": {
-    "FTEC": 13.14,
-    "MNST": 3.0,
-    "NVDA": 26.4,
-    "SKHY": 45.68,
+    "FTEC": 13.11,
+    "MNST": 3.13,
+    "NVDA": 26.35,
+    "SKHY": 45.61,
     "UUUU": 1.34,
-    "VOO": 10.43
+    "VOO": 10.47
   },
   "matrices": {
     "covariance": {
       "FTEC": {
-        "FTEC": 0.087252,
-        "MNST": -0.002295,
-        "NVDA": 0.123622,
-        "SKHY": 0.256959,
-        "UUUU": 0.134446,
-        "VOO": 0.040451
+        "FTEC": 0.087212,
+        "MNST": -0.002086,
+        "NVDA": 0.123695,
+        "SKHY": 0.25491,
+        "UUUU": 0.133856,
+        "VOO": 0.040498
       },
       "MNST": {
-        "FTEC": -0.002295,
-        "MNST": 0.071604,
-        "NVDA": -0.017429,
-        "SKHY": -0.040258,
-        "UUUU": -0.017745,
-        "VOO": 0.004423
+        "FTEC": -0.002086,
+        "MNST": 0.071412,
+        "NVDA": -0.017075,
+        "SKHY": -0.039761,
+        "UUUU": -0.016556,
+        "VOO": 0.004525
       },
       "NVDA": {
-        "FTEC": 0.123622,
-        "MNST": -0.017429,
-        "NVDA": 0.2881,
-        "SKHY": 0.42542,
-        "UUUU": 0.173882,
-        "VOO": 0.058505
+        "FTEC": 0.123695,
+        "MNST": -0.017075,
+        "NVDA": 0.288569,
+        "SKHY": 0.422287,
+        "UUUU": 0.173417,
+        "VOO": 0.058703
       },
       "SKHY": {
-        "FTEC": 0.256959,
-        "MNST": -0.040258,
-        "NVDA": 0.42542,
-        "SKHY": 1.039771,
-        "UUUU": 0.367353,
-        "VOO": 0.101974
+        "FTEC": 0.25491,
+        "MNST": -0.039761,
+        "NVDA": 0.422287,
+        "SKHY": 1.031225,
+        "UUUU": 0.364318,
+        "VOO": 0.101293
       },
       "UUUU": {
-        "FTEC": 0.134446,
-        "MNST": -0.017745,
-        "NVDA": 0.173882,
-        "SKHY": 0.367353,
-        "UUUU": 0.695718,
-        "VOO": 0.066932
+        "FTEC": 0.133856,
+        "MNST": -0.016556,
+        "NVDA": 0.173417,
+        "SKHY": 0.364318,
+        "UUUU": 0.691004,
+        "VOO": 0.066895
       },
       "VOO": {
-        "FTEC": 0.040451,
-        "MNST": 0.004423,
-        "NVDA": 0.058505,
-        "SKHY": 0.101974,
-        "UUUU": 0.066932,
-        "VOO": 0.023354
+        "FTEC": 0.040498,
+        "MNST": 0.004525,
+        "NVDA": 0.058703,
+        "SKHY": 0.101293,
+        "UUUU": 0.066895,
+        "VOO": 0.023432
       }
     },
     "correlation": {
       "FTEC": {
         "FTEC": 1.0,
-        "MNST": -0.029,
+        "MNST": -0.0264,
         "NVDA": 0.7797,
-        "SKHY": 0.7483,
-        "UUUU": 0.5457,
-        "VOO": 0.8961
+        "SKHY": 0.7484,
+        "UUUU": 0.5453,
+        "VOO": 0.8959
       },
       "MNST": {
-        "FTEC": -0.029,
+        "FTEC": -0.0264,
         "MNST": 1.0,
-        "NVDA": -0.1213,
-        "SKHY": -0.1522,
-        "UUUU": -0.0795,
-        "VOO": 0.1082
+        "NVDA": -0.1189,
+        "SKHY": -0.1515,
+        "UUUU": -0.0745,
+        "VOO": 0.1106
       },
       "NVDA": {
         "FTEC": 0.7797,
-        "MNST": -0.1213,
+        "MNST": -0.1189,
         "NVDA": 1.0,
         "SKHY": 0.6014,
         "UUUU": 0.3884,
-        "VOO": 0.7133
+        "VOO": 0.7139
       },
       "SKHY": {
-        "FTEC": 0.7483,
-        "MNST": -0.1522,
+        "FTEC": 0.7484,
+        "MNST": -0.1515,
         "NVDA": 0.6014,
         "SKHY": 1.0,
         "UUUU": 0.4921,
-        "VOO": 0.5704
+        "VOO": 0.5698
       },
       "UUUU": {
-        "FTEC": 0.5457,
-        "MNST": -0.0795,
+        "FTEC": 0.5453,
+        "MNST": -0.0745,
         "NVDA": 0.3884,
         "SKHY": 0.4921,
         "UUUU": 1.0,
-        "VOO": 0.5251
+        "VOO": 0.5257
       },
       "VOO": {
-        "FTEC": 0.8961,
-        "MNST": 0.1082,
-        "NVDA": 0.7133,
-        "SKHY": 0.5704,
-        "UUUU": 0.5251,
+        "FTEC": 0.8959,
+        "MNST": 0.1106,
+        "NVDA": 0.7139,
+        "SKHY": 0.5698,
+        "UUUU": 0.5257,
         "VOO": 1.0
       }
     }
   },
   "growth_chart": [
     {
-      "date": "2025-12-02",
-      "portfolio": 100.0,
-      "SPY": 100.19
-    },
-    {
       "date": "2025-12-03",
-      "portfolio": 99.47,
-      "SPY": 100.53
+      "portfolio": 100.0,
+      "SPY": 100.35
     },
     {
       "date": "2025-12-04",
-      "portfolio": 101.38,
-      "SPY": 100.61
+      "portfolio": 101.92,
+      "SPY": 100.42
     },
     {
       "date": "2025-12-05",
-      "portfolio": 100.92,
-      "SPY": 100.8
-    },
-    {
-      "date": "2025-12-08",
-      "portfolio": 102.21,
-      "SPY": 100.49
-    },
-    {
-      "date": "2025-12-09",
-      "portfolio": 102.05,
-      "SPY": 100.41
-    },
-    {
-      "date": "2025-12-10",
-      "portfolio": 101.56,
-      "SPY": 101.07
-    },
-    {
-      "date": "2025-12-11",
-      "portfolio": 100.89,
-      "SPY": 101.31
-    },
-    {
-      "date": "2025-12-12",
-      "portfolio": 97.43,
-      "SPY": 100.22
-    },
-    {
-      "date": "2025-12-15",
-      "portfolio": 97.24,
-      "SPY": 100.07
-    },
-    {
-      "date": "2025-12-16",
-      "portfolio": 97.8,
-      "SPY": 99.79
-    },
-    {
-      "date": "2025-12-17",
-      "portfolio": 94.62,
-      "SPY": 98.7
-    },
-    {
-      "date": "2025-12-18",
-      "portfolio": 96.34,
-      "SPY": 99.44
-    },
-    {
-      "date": "2025-12-19",
-      "portfolio": 99.74,
-      "SPY": 100.34
-    },
-    {
-      "date": "2025-12-22",
-      "portfolio": 100.85,
-      "SPY": 100.97
-    },
-    {
-      "date": "2025-12-23",
-      "portfolio": 102.9,
-      "SPY": 101.43
-    },
-    {
-      "date": "2025-12-24",
-      "portfolio": 102.73,
-      "SPY": 101.79
-    },
-    {
-      "date": "2025-12-26",
-      "portfolio": 103.21,
-      "SPY": 101.78
-    },
-    {
-      "date": "2025-12-29",
-      "portfolio": 102.45,
-      "SPY": 101.41
-    },
-    {
-      "date": "2025-12-30",
-      "portfolio": 101.77,
-      "SPY": 101.29
-    },
-    {
-      "date": "2025-12-31",
-      "portfolio": 101.23,
-      "SPY": 100.54
-    },
-    {
-      "date": "2026-01-02",
-      "portfolio": 102.07,
-      "SPY": 100.72
-    },
-    {
-      "date": "2026-01-05",
-      "portfolio": 102.16,
-      "SPY": 101.39
-    },
-    {
-      "date": "2026-01-06",
-      "portfolio": 102.23,
-      "SPY": 102.0
-    },
-    {
-      "date": "2026-01-07",
-      "portfolio": 102.96,
-      "SPY": 101.67
-    },
-    {
-      "date": "2026-01-08",
-      "portfolio": 101.93,
-      "SPY": 101.66
-    },
-    {
-      "date": "2026-01-09",
-      "portfolio": 102.36,
-      "SPY": 102.33
-    },
-    {
-      "date": "2026-01-12",
-      "portfolio": 102.83,
-      "SPY": 102.49
-    },
-    {
-      "date": "2026-01-13",
-      "portfolio": 103.5,
-      "SPY": 102.29
-    },
-    {
-      "date": "2026-01-14",
-      "portfolio": 102.7,
-      "SPY": 101.78
-    },
-    {
-      "date": "2026-01-15",
-      "portfolio": 103.71,
-      "SPY": 102.06
-    },
-    {
-      "date": "2026-01-16",
-      "portfolio": 103.92,
-      "SPY": 101.97
-    },
-    {
-      "date": "2026-01-20",
-      "portfolio": 103.72,
-      "SPY": 99.9
-    },
-    {
-      "date": "2026-01-21",
-      "portfolio": 104.63,
-      "SPY": 101.05
-    },
-    {
-      "date": "2026-01-22",
-      "portfolio": 105.21,
-      "SPY": 101.58
-    },
-    {
-      "date": "2026-01-23",
-      "portfolio": 106.26,
-      "SPY": 101.62
-    },
-    {
-      "date": "2026-01-26",
-      "portfolio": 105.64,
-      "SPY": 102.13
-    },
-    {
-      "date": "2026-01-27",
-      "portfolio": 106.5,
-      "SPY": 102.54
-    },
-    {
-      "date": "2026-01-28",
-      "portfolio": 107.53,
-      "SPY": 102.53
-    },
-    {
-      "date": "2026-01-29",
-      "portfolio": 106.49,
-      "SPY": 102.33
-    },
-    {
-      "date": "2026-01-30",
-      "portfolio": 105.73,
-      "SPY": 102.02
-    },
-    {
-      "date": "2026-02-02",
-      "portfolio": 105.03,
-      "SPY": 102.53
-    },
-    {
-      "date": "2026-02-03",
-      "portfolio": 104.6,
-      "SPY": 101.66
-    },
-    {
-      "date": "2026-02-04",
-      "portfolio": 102.46,
-      "SPY": 101.17
-    },
-    {
-      "date": "2026-02-05",
-      "portfolio": 101.28,
-      "SPY": 99.9
-    },
-    {
-      "date": "2026-02-06",
-      "portfolio": 105.09,
-      "SPY": 101.82
-    },
-    {
-      "date": "2026-02-09",
-      "portfolio": 105.9,
-      "SPY": 102.31
-    },
-    {
-      "date": "2026-02-10",
-      "portfolio": 105.03,
-      "SPY": 102.04
-    },
-    {
-      "date": "2026-02-11",
-      "portfolio": 105.61,
-      "SPY": 102.02
-    },
-    {
-      "date": "2026-02-12",
-      "portfolio": 104.24,
-      "SPY": 100.44
-    },
-    {
-      "date": "2026-02-13",
-      "portfolio": 103.66,
-      "SPY": 100.51
-    },
-    {
-      "date": "2026-02-17",
-      "portfolio": 104.53,
-      "SPY": 100.68
-    },
-    {
-      "date": "2026-02-18",
-      "portfolio": 105.51,
-      "SPY": 101.18
-    },
-    {
-      "date": "2026-02-19",
-      "portfolio": 105.04,
-      "SPY": 100.92
-    },
-    {
-      "date": "2026-02-20",
-      "portfolio": 106.14,
-      "SPY": 101.65
-    },
-    {
-      "date": "2026-02-23",
-      "portfolio": 106.16,
+      "portfolio": 101.46,
       "SPY": 100.61
     },
     {
-      "date": "2026-02-24",
-      "portfolio": 107.4,
-      "SPY": 101.34
+      "date": "2025-12-08",
+      "portfolio": 102.76,
+      "SPY": 100.31
     },
     {
-      "date": "2026-02-25",
-      "portfolio": 108.25,
-      "SPY": 102.19
+      "date": "2025-12-09",
+      "portfolio": 102.6,
+      "SPY": 100.22
     },
     {
-      "date": "2026-02-26",
-      "portfolio": 106.75,
-      "SPY": 101.63
+      "date": "2025-12-10",
+      "portfolio": 102.1,
+      "SPY": 100.89
     },
     {
-      "date": "2026-02-27",
-      "portfolio": 104.4,
-      "SPY": 101.14
+      "date": "2025-12-11",
+      "portfolio": 101.43,
+      "SPY": 101.12
     },
     {
-      "date": "2026-03-02",
-      "portfolio": 104.2,
-      "SPY": 101.2
+      "date": "2025-12-12",
+      "portfolio": 97.95,
+      "SPY": 100.03
     },
     {
-      "date": "2026-03-03",
-      "portfolio": 102.17,
-      "SPY": 100.3
+      "date": "2025-12-15",
+      "portfolio": 97.76,
+      "SPY": 99.88
     },
     {
-      "date": "2026-03-04",
-      "portfolio": 103.04,
-      "SPY": 101.01
+      "date": "2025-12-16",
+      "portfolio": 98.32,
+      "SPY": 99.61
     },
     {
-      "date": "2026-03-05",
-      "portfolio": 101.98,
-      "SPY": 100.45
+      "date": "2025-12-17",
+      "portfolio": 95.12,
+      "SPY": 98.51
     },
     {
-      "date": "2026-03-06",
-      "portfolio": 99.84,
-      "SPY": 99.13
+      "date": "2025-12-18",
+      "portfolio": 96.85,
+      "SPY": 99.26
     },
     {
-      "date": "2026-03-09",
-      "portfolio": 101.28,
-      "SPY": 100.0
+      "date": "2025-12-19",
+      "portfolio": 100.28,
+      "SPY": 100.16
     },
     {
-      "date": "2026-03-10",
-      "portfolio": 101.98,
-      "SPY": 99.84
+      "date": "2025-12-22",
+      "portfolio": 101.4,
+      "SPY": 100.78
     },
     {
-      "date": "2026-03-11",
-      "portfolio": 102.46,
+      "date": "2025-12-23",
+      "portfolio": 103.45,
+      "SPY": 101.24
+    },
+    {
+      "date": "2025-12-24",
+      "portfolio": 103.28,
+      "SPY": 101.6
+    },
+    {
+      "date": "2025-12-26",
+      "portfolio": 103.76,
+      "SPY": 101.59
+    },
+    {
+      "date": "2025-12-29",
+      "portfolio": 103.0,
+      "SPY": 101.23
+    },
+    {
+      "date": "2025-12-30",
+      "portfolio": 102.32,
+      "SPY": 101.1
+    },
+    {
+      "date": "2025-12-31",
+      "portfolio": 101.77,
+      "SPY": 100.35
+    },
+    {
+      "date": "2026-01-02",
+      "portfolio": 102.62,
+      "SPY": 100.54
+    },
+    {
+      "date": "2026-01-05",
+      "portfolio": 102.71,
+      "SPY": 101.21
+    },
+    {
+      "date": "2026-01-06",
+      "portfolio": 102.77,
+      "SPY": 101.81
+    },
+    {
+      "date": "2026-01-07",
+      "portfolio": 103.52,
+      "SPY": 101.48
+    },
+    {
+      "date": "2026-01-08",
+      "portfolio": 102.47,
+      "SPY": 101.47
+    },
+    {
+      "date": "2026-01-09",
+      "portfolio": 102.91,
+      "SPY": 102.14
+    },
+    {
+      "date": "2026-01-12",
+      "portfolio": 103.39,
+      "SPY": 102.3
+    },
+    {
+      "date": "2026-01-13",
+      "portfolio": 104.05,
+      "SPY": 102.1
+    },
+    {
+      "date": "2026-01-14",
+      "portfolio": 103.26,
+      "SPY": 101.59
+    },
+    {
+      "date": "2026-01-15",
+      "portfolio": 104.27,
+      "SPY": 101.87
+    },
+    {
+      "date": "2026-01-16",
+      "portfolio": 104.48,
+      "SPY": 101.79
+    },
+    {
+      "date": "2026-01-20",
+      "portfolio": 104.28,
       "SPY": 99.71
     },
     {
-      "date": "2026-03-12",
-      "portfolio": 101.07,
-      "SPY": 98.2
+      "date": "2026-01-21",
+      "portfolio": 105.19,
+      "SPY": 100.86
     },
     {
-      "date": "2026-03-13",
-      "portfolio": 100.19,
-      "SPY": 97.64
+      "date": "2026-01-22",
+      "portfolio": 105.77,
+      "SPY": 101.39
     },
     {
-      "date": "2026-03-16",
-      "portfolio": 101.2,
-      "SPY": 98.64
-    },
-    {
-      "date": "2026-03-17",
-      "portfolio": 101.35,
-      "SPY": 98.9
-    },
-    {
-      "date": "2026-03-18",
-      "portfolio": 99.21,
-      "SPY": 97.52
-    },
-    {
-      "date": "2026-03-19",
-      "portfolio": 98.62,
-      "SPY": 97.28
-    },
-    {
-      "date": "2026-03-20",
-      "portfolio": 96.78,
-      "SPY": 95.88
-    },
-    {
-      "date": "2026-03-23",
-      "portfolio": 98.02,
-      "SPY": 96.89
-    },
-    {
-      "date": "2026-03-24",
-      "portfolio": 97.49,
-      "SPY": 96.56
-    },
-    {
-      "date": "2026-03-25",
-      "portfolio": 98.46,
-      "SPY": 97.1
-    },
-    {
-      "date": "2026-03-26",
-      "portfolio": 95.79,
-      "SPY": 95.37
-    },
-    {
-      "date": "2026-03-27",
-      "portfolio": 94.42,
-      "SPY": 93.74
-    },
-    {
-      "date": "2026-03-30",
-      "portfolio": 93.32,
-      "SPY": 93.43
-    },
-    {
-      "date": "2026-03-31",
-      "portfolio": 96.79,
-      "SPY": 96.14
-    },
-    {
-      "date": "2026-04-01",
-      "portfolio": 97.44,
-      "SPY": 96.87
-    },
-    {
-      "date": "2026-04-02",
-      "portfolio": 97.66,
-      "SPY": 96.96
-    },
-    {
-      "date": "2026-04-06",
-      "portfolio": 98.56,
-      "SPY": 97.41
-    },
-    {
-      "date": "2026-04-07",
-      "portfolio": 98.0,
-      "SPY": 97.46
-    },
-    {
-      "date": "2026-04-08",
-      "portfolio": 100.85,
-      "SPY": 99.94
-    },
-    {
-      "date": "2026-04-09",
-      "portfolio": 101.68,
-      "SPY": 100.52
-    },
-    {
-      "date": "2026-04-10",
-      "portfolio": 102.28,
-      "SPY": 100.45
-    },
-    {
-      "date": "2026-04-13",
-      "portfolio": 102.95,
+      "date": "2026-01-23",
+      "portfolio": 106.83,
       "SPY": 101.43
     },
     {
+      "date": "2026-01-26",
+      "portfolio": 106.2,
+      "SPY": 101.94
+    },
+    {
+      "date": "2026-01-27",
+      "portfolio": 107.07,
+      "SPY": 102.35
+    },
+    {
+      "date": "2026-01-28",
+      "portfolio": 108.11,
+      "SPY": 102.34
+    },
+    {
+      "date": "2026-01-29",
+      "portfolio": 107.06,
+      "SPY": 102.14
+    },
+    {
+      "date": "2026-01-30",
+      "portfolio": 106.3,
+      "SPY": 101.83
+    },
+    {
+      "date": "2026-02-02",
+      "portfolio": 105.6,
+      "SPY": 102.34
+    },
+    {
+      "date": "2026-02-03",
+      "portfolio": 105.16,
+      "SPY": 101.47
+    },
+    {
+      "date": "2026-02-04",
+      "portfolio": 103.01,
+      "SPY": 100.98
+    },
+    {
+      "date": "2026-02-05",
+      "portfolio": 101.83,
+      "SPY": 99.72
+    },
+    {
+      "date": "2026-02-06",
+      "portfolio": 105.65,
+      "SPY": 101.63
+    },
+    {
+      "date": "2026-02-09",
+      "portfolio": 106.47,
+      "SPY": 102.12
+    },
+    {
+      "date": "2026-02-10",
+      "portfolio": 105.59,
+      "SPY": 101.85
+    },
+    {
+      "date": "2026-02-11",
+      "portfolio": 106.17,
+      "SPY": 101.83
+    },
+    {
+      "date": "2026-02-12",
+      "portfolio": 104.8,
+      "SPY": 100.26
+    },
+    {
+      "date": "2026-02-13",
+      "portfolio": 104.22,
+      "SPY": 100.33
+    },
+    {
+      "date": "2026-02-17",
+      "portfolio": 105.1,
+      "SPY": 100.49
+    },
+    {
+      "date": "2026-02-18",
+      "portfolio": 106.07,
+      "SPY": 101.0
+    },
+    {
+      "date": "2026-02-19",
+      "portfolio": 105.61,
+      "SPY": 100.73
+    },
+    {
+      "date": "2026-02-20",
+      "portfolio": 106.71,
+      "SPY": 101.46
+    },
+    {
+      "date": "2026-02-23",
+      "portfolio": 106.73,
+      "SPY": 100.42
+    },
+    {
+      "date": "2026-02-24",
+      "portfolio": 107.98,
+      "SPY": 101.15
+    },
+    {
+      "date": "2026-02-25",
+      "portfolio": 108.83,
+      "SPY": 102.01
+    },
+    {
+      "date": "2026-02-26",
+      "portfolio": 107.32,
+      "SPY": 101.44
+    },
+    {
+      "date": "2026-02-27",
+      "portfolio": 104.96,
+      "SPY": 100.95
+    },
+    {
+      "date": "2026-03-02",
+      "portfolio": 104.76,
+      "SPY": 101.01
+    },
+    {
+      "date": "2026-03-03",
+      "portfolio": 102.72,
+      "SPY": 100.12
+    },
+    {
+      "date": "2026-03-04",
+      "portfolio": 103.6,
+      "SPY": 100.83
+    },
+    {
+      "date": "2026-03-05",
+      "portfolio": 102.53,
+      "SPY": 100.26
+    },
+    {
+      "date": "2026-03-06",
+      "portfolio": 100.38,
+      "SPY": 98.95
+    },
+    {
+      "date": "2026-03-09",
+      "portfolio": 101.82,
+      "SPY": 99.82
+    },
+    {
+      "date": "2026-03-10",
+      "portfolio": 102.53,
+      "SPY": 99.66
+    },
+    {
+      "date": "2026-03-11",
+      "portfolio": 103.01,
+      "SPY": 99.53
+    },
+    {
+      "date": "2026-03-12",
+      "portfolio": 101.62,
+      "SPY": 98.02
+    },
+    {
+      "date": "2026-03-13",
+      "portfolio": 100.73,
+      "SPY": 97.46
+    },
+    {
+      "date": "2026-03-16",
+      "portfolio": 101.75,
+      "SPY": 98.46
+    },
+    {
+      "date": "2026-03-17",
+      "portfolio": 101.89,
+      "SPY": 98.71
+    },
+    {
+      "date": "2026-03-18",
+      "portfolio": 99.74,
+      "SPY": 97.34
+    },
+    {
+      "date": "2026-03-19",
+      "portfolio": 99.15,
+      "SPY": 97.1
+    },
+    {
+      "date": "2026-03-20",
+      "portfolio": 97.3,
+      "SPY": 95.71
+    },
+    {
+      "date": "2026-03-23",
+      "portfolio": 98.55,
+      "SPY": 96.71
+    },
+    {
+      "date": "2026-03-24",
+      "portfolio": 98.01,
+      "SPY": 96.39
+    },
+    {
+      "date": "2026-03-25",
+      "portfolio": 98.99,
+      "SPY": 96.92
+    },
+    {
+      "date": "2026-03-26",
+      "portfolio": 96.31,
+      "SPY": 95.19
+    },
+    {
+      "date": "2026-03-27",
+      "portfolio": 94.92,
+      "SPY": 93.57
+    },
+    {
+      "date": "2026-03-30",
+      "portfolio": 93.83,
+      "SPY": 93.26
+    },
+    {
+      "date": "2026-03-31",
+      "portfolio": 97.31,
+      "SPY": 95.97
+    },
+    {
+      "date": "2026-04-01",
+      "portfolio": 97.97,
+      "SPY": 96.69
+    },
+    {
+      "date": "2026-04-02",
+      "portfolio": 98.19,
+      "SPY": 96.78
+    },
+    {
+      "date": "2026-04-06",
+      "portfolio": 99.09,
+      "SPY": 97.23
+    },
+    {
+      "date": "2026-04-07",
+      "portfolio": 98.52,
+      "SPY": 97.28
+    },
+    {
+      "date": "2026-04-08",
+      "portfolio": 101.39,
+      "SPY": 99.75
+    },
+    {
+      "date": "2026-04-09",
+      "portfolio": 102.22,
+      "SPY": 100.33
+    },
+    {
+      "date": "2026-04-10",
+      "portfolio": 102.83,
+      "SPY": 100.26
+    },
+    {
+      "date": "2026-04-13",
+      "portfolio": 103.5,
+      "SPY": 101.24
+    },
+    {
       "date": "2026-04-14",
-      "portfolio": 104.6,
-      "SPY": 102.67
+      "portfolio": 105.16,
+      "SPY": 102.48
     },
     {
       "date": "2026-04-15",
-      "portfolio": 105.69,
-      "SPY": 103.48
+      "portfolio": 106.26,
+      "SPY": 103.29
     },
     {
       "date": "2026-04-16",
-      "portfolio": 105.98,
-      "SPY": 103.73
+      "portfolio": 106.55,
+      "SPY": 103.54
     },
     {
       "date": "2026-04-17",
-      "portfolio": 107.53,
-      "SPY": 104.99
+      "portfolio": 108.11,
+      "SPY": 104.79
     },
     {
       "date": "2026-04-20",
-      "portfolio": 107.97,
-      "SPY": 104.78
+      "portfolio": 108.55,
+      "SPY": 104.58
     },
     {
       "date": "2026-04-21",
-      "portfolio": 106.54,
-      "SPY": 104.09
+      "portfolio": 107.11,
+      "SPY": 103.9
     },
     {
       "date": "2026-04-22",
-      "portfolio": 108.2,
-      "SPY": 105.14
+      "portfolio": 108.78,
+      "SPY": 104.95
     },
     {
       "date": "2026-04-23",
-      "portfolio": 107.87,
-      "SPY": 104.74
+      "portfolio": 108.44,
+      "SPY": 104.54
     },
     {
       "date": "2026-04-24",
-      "portfolio": 109.77,
-      "SPY": 105.55
+      "portfolio": 110.36,
+      "SPY": 105.35
     },
     {
       "date": "2026-04-27",
-      "portfolio": 110.78,
-      "SPY": 105.73
+      "portfolio": 111.38,
+      "SPY": 105.53
     },
     {
       "date": "2026-04-28",
-      "portfolio": 109.84,
-      "SPY": 105.21
+      "portfolio": 110.43,
+      "SPY": 105.02
     },
     {
       "date": "2026-04-29",
-      "portfolio": 109.04,
-      "SPY": 105.2
+      "portfolio": 109.62,
+      "SPY": 105.0
     },
     {
       "date": "2026-04-30",
-      "portfolio": 108.31,
-      "SPY": 106.24
+      "portfolio": 108.89,
+      "SPY": 106.05
     },
     {
       "date": "2026-05-01",
-      "portfolio": 108.52,
-      "SPY": 106.54
+      "portfolio": 109.1,
+      "SPY": 106.34
     },
     {
       "date": "2026-05-04",
-      "portfolio": 107.73,
-      "SPY": 106.15
+      "portfolio": 108.3,
+      "SPY": 105.95
     },
     {
       "date": "2026-05-05",
-      "portfolio": 108.08,
-      "SPY": 107.0
-    },
-    {
-      "date": "2026-05-06",
-      "portfolio": 111.62,
-      "SPY": 108.49
-    },
-    {
-      "date": "2026-05-07",
-      "portfolio": 111.59,
-      "SPY": 108.15
-    },
-    {
-      "date": "2026-05-08",
-      "portfolio": 116.26,
-      "SPY": 109.05
-    },
-    {
-      "date": "2026-05-11",
-      "portfolio": 117.34,
-      "SPY": 109.3
-    },
-    {
-      "date": "2026-05-12",
-      "portfolio": 116.87,
-      "SPY": 109.13
-    },
-    {
-      "date": "2026-05-13",
-      "portfolio": 117.87,
-      "SPY": 109.74
-    },
-    {
-      "date": "2026-05-14",
-      "portfolio": 119.73,
-      "SPY": 110.61
-    },
-    {
-      "date": "2026-05-15",
-      "portfolio": 117.75,
-      "SPY": 109.28
-    },
-    {
-      "date": "2026-05-18",
-      "portfolio": 117.41,
-      "SPY": 109.2
-    },
-    {
-      "date": "2026-05-19",
-      "portfolio": 115.84,
-      "SPY": 108.47
-    },
-    {
-      "date": "2026-05-20",
-      "portfolio": 117.27,
-      "SPY": 109.58
-    },
-    {
-      "date": "2026-05-21",
-      "portfolio": 116.84,
-      "SPY": 109.8
-    },
-    {
-      "date": "2026-05-22",
-      "portfolio": 116.73,
-      "SPY": 110.23
-    },
-    {
-      "date": "2026-05-26",
-      "portfolio": 117.54,
-      "SPY": 110.97
-    },
-    {
-      "date": "2026-05-27",
-      "portfolio": 117.74,
-      "SPY": 110.95
-    },
-    {
-      "date": "2026-05-28",
-      "portfolio": 117.98,
-      "SPY": 111.56
-    },
-    {
-      "date": "2026-05-29",
-      "portfolio": 117.93,
-      "SPY": 111.84
-    },
-    {
-      "date": "2026-06-01",
-      "portfolio": 120.78,
-      "SPY": 112.14
-    },
-    {
-      "date": "2026-06-02",
-      "portfolio": 120.89,
-      "SPY": 112.29
-    },
-    {
-      "date": "2026-06-03",
-      "portfolio": 119.16,
-      "SPY": 111.5
-    },
-    {
-      "date": "2026-06-04",
-      "portfolio": 119.43,
-      "SPY": 111.93
-    },
-    {
-      "date": "2026-06-05",
-      "portfolio": 115.27,
-      "SPY": 109.04
-    },
-    {
-      "date": "2026-06-08",
-      "portfolio": 115.85,
-      "SPY": 109.28
-    },
-    {
-      "date": "2026-06-09",
-      "portfolio": 115.77,
-      "SPY": 108.96
-    },
-    {
-      "date": "2026-06-10",
-      "portfolio": 113.96,
-      "SPY": 107.25
-    },
-    {
-      "date": "2026-06-11",
-      "portfolio": 116.29,
-      "SPY": 109.07
-    },
-    {
-      "date": "2026-06-12",
-      "portfolio": 116.9,
-      "SPY": 109.66
-    },
-    {
-      "date": "2026-06-15",
-      "portfolio": 119.43,
-      "SPY": 111.59
-    },
-    {
-      "date": "2026-06-16",
-      "portfolio": 117.85,
-      "SPY": 110.93
-    },
-    {
-      "date": "2026-06-17",
-      "portfolio": 116.44,
-      "SPY": 109.54
-    },
-    {
-      "date": "2026-06-18",
-      "portfolio": 118.29,
-      "SPY": 110.68
-    },
-    {
-      "date": "2026-06-22",
-      "portfolio": 118.5,
-      "SPY": 110.33
-    },
-    {
-      "date": "2026-06-23",
-      "portfolio": 116.15,
-      "SPY": 108.73
-    },
-    {
-      "date": "2026-06-24",
-      "portfolio": 116.12,
-      "SPY": 108.68
-    },
-    {
-      "date": "2026-06-25",
-      "portfolio": 115.98,
-      "SPY": 108.84
-    },
-    {
-      "date": "2026-06-26",
-      "portfolio": 115.34,
-      "SPY": 108.05
-    },
-    {
-      "date": "2026-06-29",
-      "portfolio": 117.05,
-      "SPY": 109.83
-    },
-    {
-      "date": "2026-06-30",
-      "portfolio": 118.01,
-      "SPY": 110.69
-    },
-    {
-      "date": "2026-07-01",
-      "portfolio": 117.58,
-      "SPY": 110.54
-    },
-    {
-      "date": "2026-07-02",
-      "portfolio": 116.73,
-      "SPY": 110.39
-    },
-    {
-      "date": "2026-07-06",
-      "portfolio": 117.29,
-      "SPY": 111.35
-    },
-    {
-      "date": "2026-07-07",
-      "portfolio": 116.62,
-      "SPY": 110.82
-    },
-    {
-      "date": "2026-07-08",
-      "portfolio": 117.27,
-      "SPY": 110.48
-    },
-    {
-      "date": "2026-07-09",
-      "portfolio": 118.26,
-      "SPY": 111.42
-    },
-    {
-      "date": "2026-07-10",
-      "portfolio": 120.01,
-      "SPY": 111.9
-    },
-    {
-      "date": "2026-07-13",
-      "portfolio": 118.03,
-      "SPY": 111.04
-    },
-    {
-      "date": "2026-07-14",
-      "portfolio": 120.02,
-      "SPY": 111.43
-    },
-    {
-      "date": "2026-07-15",
-      "portfolio": 119.87,
-      "SPY": 111.88
-    },
-    {
-      "date": "2026-07-16",
-      "portfolio": 119.25,
-      "SPY": 111.27
-    },
-    {
-      "date": "2026-07-17",
-      "portfolio": 117.14,
-      "SPY": 110.17
-    },
-    {
-      "date": "2026-07-20",
-      "portfolio": 116.48,
-      "SPY": 109.99
-    },
-    {
-      "date": "2026-07-21",
-      "portfolio": 117.56,
-      "SPY": 110.91
-    },
-    {
-      "date": "2026-07-22",
-      "portfolio": 118.52,
-      "SPY": 110.78
-    },
-    {
-      "date": "2026-07-23",
-      "portfolio": 117.28,
-      "SPY": 109.41
-    },
-    {
-      "date": "2026-07-24",
-      "portfolio": 115.33,
-      "SPY": 109.52
-    },
-    {
-      "date": "2026-07-27",
-      "portfolio": 113.4,
-      "SPY": 109.55
-    },
-    {
-      "date": "2026-07-28",
-      "portfolio": 112.78,
-      "SPY": 109.81
-    },
-    {
-      "date": "2026-07-29",
-      "portfolio": 110.58,
-      "SPY": 108.12
-    },
-    {
-      "date": "2026-07-30",
-      "portfolio": 115.49,
-      "SPY": 109.93
-    },
-    {
-      "date": "2026-07-31",
-      "portfolio": 115.23,
-      "SPY": 110.72
-    },
-    {
-      "date": "2026-08-03",
-      "portfolio": 115.72,
-      "SPY": 112.3
-    },
-    {
-      "date": "2026-08-04",
-      "portfolio": 119.33,
-      "SPY": 114.33
-    },
-    {
-      "date": "2026-08-05",
-      "portfolio": 119.72,
-      "SPY": 114.1
-    },
-    {
-      "date": "2026-08-06",
-      "portfolio": 118.65,
-      "SPY": 113.91
-    },
-    {
-      "date": "2026-08-07",
-      "portfolio": 118.01,
-      "SPY": 114.61
-    },
-    {
-      "date": "2026-08-10",
-      "portfolio": 117.05,
-      "SPY": 114.58
-    },
-    {
-      "date": "2026-08-11",
-      "portfolio": 117.73,
-      "SPY": 114.21
-    },
-    {
-      "date": "2026-08-12",
-      "portfolio": 120.68,
-      "SPY": 114.5
-    },
-    {
-      "date": "2026-08-13",
-      "portfolio": 123.08,
-      "SPY": 115.3
-    },
-    {
-      "date": "2026-08-14",
-      "portfolio": 123.2,
-      "SPY": 115.07
-    },
-    {
-      "date": "2026-08-17",
-      "portfolio": 122.87,
-      "SPY": 114.52
-    },
-    {
-      "date": "2026-08-18",
-      "portfolio": 120.64,
-      "SPY": 113.75
-    },
-    {
-      "date": "2026-08-19",
-      "portfolio": 120.51,
-      "SPY": 113.99
-    },
-    {
-      "date": "2026-08-20",
-      "portfolio": 120.92,
-      "SPY": 113.03
-    },
-    {
-      "date": "2026-08-21",
-      "portfolio": 121.18,
-      "SPY": 113.49
-    },
-    {
-      "date": "2026-08-24",
-      "portfolio": 119.66,
-      "SPY": 113.16
-    },
-    {
-      "date": "2026-08-25",
-      "portfolio": 121.05,
-      "SPY": 113.52
-    },
-    {
-      "date": "2026-08-26",
-      "portfolio": 119.91,
-      "SPY": 113.55
-    },
-    {
-      "date": "2026-08-27",
-      "portfolio": 122.71,
-      "SPY": 114.29
-    },
-    {
-      "date": "2026-08-28",
-      "portfolio": 120.95,
-      "SPY": 114.03
-    },
-    {
-      "date": "2026-08-31",
-      "portfolio": 121.23,
-      "SPY": 113.69
-    },
-    {
-      "date": "2026-09-01",
-      "portfolio": 119.29,
-      "SPY": 112.91
-    },
-    {
-      "date": "2026-09-02",
-      "portfolio": 120.52,
-      "SPY": 113.41
-    },
-    {
-      "date": "2026-09-03",
-      "portfolio": 121.17,
-      "SPY": 114.6
-    },
-    {
-      "date": "2026-09-04",
-      "portfolio": 122.93,
-      "SPY": 114.16
-    },
-    {
-      "date": "2026-09-08",
-      "portfolio": 122.91,
-      "SPY": 113.53
-    },
-    {
-      "date": "2026-09-09",
-      "portfolio": 123.99,
-      "SPY": 113.0
-    },
-    {
-      "date": "2026-09-10",
-      "portfolio": 121.71,
-      "SPY": 112.32
-    },
-    {
-      "date": "2026-09-11",
-      "portfolio": 122.43,
-      "SPY": 113.28
-    },
-    {
-      "date": "2026-09-14",
-      "portfolio": 119.66,
-      "SPY": 112.78
-    },
-    {
-      "date": "2026-09-15",
-      "portfolio": 119.73,
-      "SPY": 112.26
-    },
-    {
-      "date": "2026-09-16",
-      "portfolio": 119.8,
-      "SPY": 111.76
-    },
-    {
-      "date": "2026-09-17",
-      "portfolio": 122.17,
-      "SPY": 113.03
-    },
-    {
-      "date": "2026-09-18",
-      "portfolio": 123.34,
-      "SPY": 113.18
-    },
-    {
-      "date": "2026-09-21",
-      "portfolio": 124.67,
-      "SPY": 114.93
-    },
-    {
-      "date": "2026-09-22",
-      "portfolio": 125.95,
-      "SPY": 114.91
-    },
-    {
-      "date": "2026-09-23",
-      "portfolio": 124.16,
-      "SPY": 114.09
-    },
-    {
-      "date": "2026-09-24",
-      "portfolio": 122.8,
-      "SPY": 113.99
-    },
-    {
-      "date": "2026-09-25",
-      "portfolio": 124.08,
-      "SPY": 114.61
-    },
-    {
-      "date": "2026-09-28",
-      "portfolio": 122.16,
-      "SPY": 113.76
-    },
-    {
-      "date": "2026-09-29",
-      "portfolio": 122.42,
-      "SPY": 113.55
-    },
-    {
-      "date": "2026-09-30",
-      "portfolio": 122.23,
-      "SPY": 113.32
-    },
-    {
-      "date": "2026-10-01",
-      "portfolio": 124.24,
-      "SPY": 113.52
-    },
-    {
-      "date": "2026-10-02",
-      "portfolio": 125.69,
-      "SPY": 114.36
-    },
-    {
-      "date": "2026-10-05",
-      "portfolio": 126.95,
-      "SPY": 115.13
-    },
-    {
-      "date": "2026-10-06",
-      "portfolio": 125.53,
-      "SPY": 115.76
-    },
-    {
-      "date": "2026-10-07",
-      "portfolio": 124.26,
-      "SPY": 115.48
-    },
-    {
-      "date": "2026-10-08",
-      "portfolio": 122.39,
-      "SPY": 115.0
-    },
-    {
-      "date": "2026-10-09",
-      "portfolio": 122.3,
-      "SPY": 115.68
-    },
-    {
-      "date": "2026-10-12",
-      "portfolio": 120.87,
-      "SPY": 115.62
-    },
-    {
-      "date": "2026-10-13",
-      "portfolio": 120.14,
-      "SPY": 115.6
-    },
-    {
-      "date": "2026-10-14",
-      "portfolio": 117.63,
-      "SPY": 114.35
-    },
-    {
-      "date": "2026-10-15",
-      "portfolio": 117.66,
-      "SPY": 114.68
-    },
-    {
-      "date": "2026-10-16",
-      "portfolio": 115.48,
-      "SPY": 113.41
-    },
-    {
-      "date": "2026-10-19",
-      "portfolio": 117.59,
-      "SPY": 113.89
-    },
-    {
-      "date": "2026-10-20",
-      "portfolio": 117.33,
-      "SPY": 114.27
-    },
-    {
-      "date": "2026-10-21",
-      "portfolio": 118.65,
-      "SPY": 114.87
-    },
-    {
-      "date": "2026-10-22",
-      "portfolio": 115.45,
-      "SPY": 113.51
-    },
-    {
-      "date": "2026-10-23",
-      "portfolio": 115.22,
-      "SPY": 112.92
-    },
-    {
-      "date": "2026-10-26",
-      "portfolio": 117.15,
-      "SPY": 113.72
-    },
-    {
-      "date": "2026-10-27",
-      "portfolio": 117.65,
-      "SPY": 114.36
-    },
-    {
-      "date": "2026-10-28",
-      "portfolio": 120.16,
-      "SPY": 114.75
-    },
-    {
-      "date": "2026-10-29",
-      "portfolio": 119.73,
-      "SPY": 114.32
-    },
-    {
-      "date": "2026-10-30",
-      "portfolio": 116.27,
-      "SPY": 112.29
-    },
-    {
-      "date": "2026-11-02",
-      "portfolio": 115.56,
-      "SPY": 111.75
-    },
-    {
-      "date": "2026-11-03",
-      "portfolio": 116.29,
-      "SPY": 112.09
-    },
-    {
-      "date": "2026-11-04",
-      "portfolio": 115.86,
-      "SPY": 113.94
-    },
-    {
-      "date": "2026-11-05",
-      "portfolio": 108.11,
-      "SPY": 108.91
-    },
-    {
-      "date": "2026-11-06",
-      "portfolio": 108.2,
-      "SPY": 109.25
-    },
-    {
-      "date": "2026-11-09",
-      "portfolio": 109.23,
-      "SPY": 111.84
-    },
-    {
-      "date": "2026-11-10",
-      "portfolio": 106.85,
-      "SPY": 111.43
-    },
-    {
-      "date": "2026-11-11",
-      "portfolio": 109.91,
-      "SPY": 112.9
-    },
-    {
-      "date": "2026-11-12",
-      "portfolio": 108.26,
-      "SPY": 112.5
-    },
-    {
-      "date": "2026-11-13",
-      "portfolio": 107.24,
-      "SPY": 112.09
-    },
-    {
-      "date": "2026-11-16",
-      "portfolio": 103.73,
-      "SPY": 109.95
-    },
-    {
-      "date": "2026-11-17",
-      "portfolio": 102.47,
-      "SPY": 108.83
-    },
-    {
-      "date": "2026-11-18",
-      "portfolio": 102.1,
-      "SPY": 108.5
-    },
-    {
-      "date": "2026-11-19",
-      "portfolio": 99.67,
-      "SPY": 106.37
-    },
-    {
-      "date": "2026-11-20",
-      "portfolio": 93.04,
-      "SPY": 102.5
-    },
-    {
-      "date": "2026-11-23",
-      "portfolio": 102.18,
-      "SPY": 107.32
-    },
-    {
-      "date": "2026-11-24",
-      "portfolio": 98.67,
+      "portfolio": 108.66,
       "SPY": 106.8
     },
     {
-      "date": "2026-11-25",
-      "portfolio": 97.88,
-      "SPY": 106.49
+      "date": "2026-05-06",
+      "portfolio": 112.22,
+      "SPY": 108.29
     },
     {
-      "date": "2026-11-27",
-      "portfolio": 99.94,
-      "SPY": 108.22
+      "date": "2026-05-07",
+      "portfolio": 112.19,
+      "SPY": 107.95
     },
     {
-      "date": "2026-11-30",
-      "portfolio": 101.37,
-      "SPY": 108.9
+      "date": "2026-05-08",
+      "portfolio": 116.88,
+      "SPY": 108.85
     },
     {
-      "date": "2026-12-01",
-      "portfolio": 103.38,
-      "SPY": 109.81
+      "date": "2026-05-11",
+      "portfolio": 117.97,
+      "SPY": 109.09
     },
     {
-      "date": "2026-12-02",
-      "portfolio": 103.08,
-      "SPY": 109.78
+      "date": "2026-05-12",
+      "portfolio": 117.5,
+      "SPY": 108.93
     },
     {
-      "date": "2026-12-03",
-      "portfolio": 104.37,
-      "SPY": 109.83
+      "date": "2026-05-13",
+      "portfolio": 118.5,
+      "SPY": 109.54
     },
     {
-      "date": "2026-12-04",
-      "portfolio": 101.74,
-      "SPY": 108.18
+      "date": "2026-05-14",
+      "portfolio": 120.37,
+      "SPY": 110.4
     },
     {
-      "date": "2026-12-07",
-      "portfolio": 99.18,
-      "SPY": 107.15
+      "date": "2026-05-15",
+      "portfolio": 118.38,
+      "SPY": 109.07
     },
     {
-      "date": "2026-12-08",
-      "portfolio": 99.0,
-      "SPY": 107.63
+      "date": "2026-05-18",
+      "portfolio": 118.04,
+      "SPY": 109.0
     },
     {
-      "date": "2026-12-09",
-      "portfolio": 100.34,
-      "SPY": 107.69
+      "date": "2026-05-19",
+      "portfolio": 116.46,
+      "SPY": 108.27
     },
     {
-      "date": "2026-12-10",
-      "portfolio": 96.13,
-      "SPY": 104.53
+      "date": "2026-05-20",
+      "portfolio": 117.9,
+      "SPY": 109.38
     },
     {
-      "date": "2026-12-11",
-      "portfolio": 97.06,
-      "SPY": 104.8
+      "date": "2026-05-21",
+      "portfolio": 117.47,
+      "SPY": 109.6
     },
     {
-      "date": "2026-12-14",
-      "portfolio": 95.58,
-      "SPY": 103.63
+      "date": "2026-05-22",
+      "portfolio": 117.36,
+      "SPY": 110.03
     },
     {
-      "date": "2026-12-15",
-      "portfolio": 94.02,
-      "SPY": 102.31
+      "date": "2026-05-26",
+      "portfolio": 118.17,
+      "SPY": 110.76
     },
     {
-      "date": "2026-12-16",
-      "portfolio": 96.86,
-      "SPY": 103.44
+      "date": "2026-05-27",
+      "portfolio": 118.37,
+      "SPY": 110.74
     },
     {
-      "date": "2026-12-17",
-      "portfolio": 101.26,
-      "SPY": 106.85
+      "date": "2026-05-28",
+      "portfolio": 118.61,
+      "SPY": 111.35
     },
     {
-      "date": "2026-12-18",
-      "portfolio": 102.07,
-      "SPY": 108.43
+      "date": "2026-05-29",
+      "portfolio": 118.56,
+      "SPY": 111.63
     },
     {
-      "date": "2026-12-21",
-      "portfolio": 101.72,
-      "SPY": 109.04
+      "date": "2026-06-01",
+      "portfolio": 121.43,
+      "SPY": 111.93
     },
     {
-      "date": "2026-12-22",
-      "portfolio": 100.33,
+      "date": "2026-06-02",
+      "portfolio": 121.54,
+      "SPY": 112.09
+    },
+    {
+      "date": "2026-06-03",
+      "portfolio": 119.8,
+      "SPY": 111.3
+    },
+    {
+      "date": "2026-06-04",
+      "portfolio": 120.07,
+      "SPY": 111.72
+    },
+    {
+      "date": "2026-06-05",
+      "portfolio": 115.89,
+      "SPY": 108.84
+    },
+    {
+      "date": "2026-06-08",
+      "portfolio": 116.47,
+      "SPY": 109.08
+    },
+    {
+      "date": "2026-06-09",
+      "portfolio": 116.4,
+      "SPY": 108.76
+    },
+    {
+      "date": "2026-06-10",
+      "portfolio": 114.57,
+      "SPY": 107.05
+    },
+    {
+      "date": "2026-06-11",
+      "portfolio": 116.91,
+      "SPY": 108.87
+    },
+    {
+      "date": "2026-06-12",
+      "portfolio": 117.53,
+      "SPY": 109.46
+    },
+    {
+      "date": "2026-06-15",
+      "portfolio": 120.07,
+      "SPY": 111.39
+    },
+    {
+      "date": "2026-06-16",
+      "portfolio": 118.48,
+      "SPY": 110.72
+    },
+    {
+      "date": "2026-06-17",
+      "portfolio": 117.06,
+      "SPY": 109.34
+    },
+    {
+      "date": "2026-06-18",
+      "portfolio": 118.92,
+      "SPY": 110.48
+    },
+    {
+      "date": "2026-06-22",
+      "portfolio": 119.13,
+      "SPY": 110.13
+    },
+    {
+      "date": "2026-06-23",
+      "portfolio": 116.78,
+      "SPY": 108.53
+    },
+    {
+      "date": "2026-06-24",
+      "portfolio": 116.74,
+      "SPY": 108.48
+    },
+    {
+      "date": "2026-06-25",
+      "portfolio": 116.6,
+      "SPY": 108.64
+    },
+    {
+      "date": "2026-06-26",
+      "portfolio": 115.96,
+      "SPY": 107.85
+    },
+    {
+      "date": "2026-06-29",
+      "portfolio": 117.67,
+      "SPY": 109.63
+    },
+    {
+      "date": "2026-06-30",
+      "portfolio": 118.64,
+      "SPY": 110.48
+    },
+    {
+      "date": "2026-07-01",
+      "portfolio": 118.21,
+      "SPY": 110.33
+    },
+    {
+      "date": "2026-07-02",
+      "portfolio": 117.36,
+      "SPY": 110.19
+    },
+    {
+      "date": "2026-07-06",
+      "portfolio": 117.92,
+      "SPY": 111.15
+    },
+    {
+      "date": "2026-07-07",
+      "portfolio": 117.25,
+      "SPY": 110.62
+    },
+    {
+      "date": "2026-07-08",
+      "portfolio": 117.9,
+      "SPY": 110.28
+    },
+    {
+      "date": "2026-07-09",
+      "portfolio": 118.89,
+      "SPY": 111.21
+    },
+    {
+      "date": "2026-07-10",
+      "portfolio": 120.66,
+      "SPY": 111.69
+    },
+    {
+      "date": "2026-07-13",
+      "portfolio": 118.66,
+      "SPY": 110.84
+    },
+    {
+      "date": "2026-07-14",
+      "portfolio": 120.66,
+      "SPY": 111.23
+    },
+    {
+      "date": "2026-07-15",
+      "portfolio": 120.52,
+      "SPY": 111.67
+    },
+    {
+      "date": "2026-07-16",
+      "portfolio": 119.89,
+      "SPY": 111.06
+    },
+    {
+      "date": "2026-07-17",
+      "portfolio": 117.77,
+      "SPY": 109.97
+    },
+    {
+      "date": "2026-07-20",
+      "portfolio": 117.11,
+      "SPY": 109.79
+    },
+    {
+      "date": "2026-07-21",
+      "portfolio": 118.19,
+      "SPY": 110.7
+    },
+    {
+      "date": "2026-07-22",
+      "portfolio": 119.16,
+      "SPY": 110.58
+    },
+    {
+      "date": "2026-07-23",
+      "portfolio": 117.91,
+      "SPY": 109.21
+    },
+    {
+      "date": "2026-07-24",
+      "portfolio": 115.95,
+      "SPY": 109.32
+    },
+    {
+      "date": "2026-07-27",
+      "portfolio": 114.01,
+      "SPY": 109.34
+    },
+    {
+      "date": "2026-07-28",
+      "portfolio": 113.39,
+      "SPY": 109.61
+    },
+    {
+      "date": "2026-07-29",
+      "portfolio": 111.17,
+      "SPY": 107.92
+    },
+    {
+      "date": "2026-07-30",
+      "portfolio": 116.11,
+      "SPY": 109.73
+    },
+    {
+      "date": "2026-07-31",
+      "portfolio": 115.85,
+      "SPY": 110.52
+    },
+    {
+      "date": "2026-08-03",
+      "portfolio": 116.34,
+      "SPY": 112.09
+    },
+    {
+      "date": "2026-08-04",
+      "portfolio": 119.97,
+      "SPY": 114.11
+    },
+    {
+      "date": "2026-08-05",
+      "portfolio": 120.37,
+      "SPY": 113.89
+    },
+    {
+      "date": "2026-08-06",
+      "portfolio": 119.29,
+      "SPY": 113.7
+    },
+    {
+      "date": "2026-08-07",
+      "portfolio": 118.64,
+      "SPY": 114.4
+    },
+    {
+      "date": "2026-08-10",
+      "portfolio": 117.67,
+      "SPY": 114.37
+    },
+    {
+      "date": "2026-08-11",
+      "portfolio": 118.36,
+      "SPY": 114.0
+    },
+    {
+      "date": "2026-08-12",
+      "portfolio": 121.32,
+      "SPY": 114.29
+    },
+    {
+      "date": "2026-08-13",
+      "portfolio": 123.74,
+      "SPY": 115.08
+    },
+    {
+      "date": "2026-08-14",
+      "portfolio": 123.86,
+      "SPY": 114.86
+    },
+    {
+      "date": "2026-08-17",
+      "portfolio": 123.53,
+      "SPY": 114.31
+    },
+    {
+      "date": "2026-08-18",
+      "portfolio": 121.29,
+      "SPY": 113.54
+    },
+    {
+      "date": "2026-08-19",
+      "portfolio": 121.16,
+      "SPY": 113.78
+    },
+    {
+      "date": "2026-08-20",
+      "portfolio": 121.57,
+      "SPY": 112.82
+    },
+    {
+      "date": "2026-08-21",
+      "portfolio": 121.83,
+      "SPY": 113.28
+    },
+    {
+      "date": "2026-08-24",
+      "portfolio": 120.3,
+      "SPY": 112.95
+    },
+    {
+      "date": "2026-08-25",
+      "portfolio": 121.7,
+      "SPY": 113.31
+    },
+    {
+      "date": "2026-08-26",
+      "portfolio": 120.56,
+      "SPY": 113.34
+    },
+    {
+      "date": "2026-08-27",
+      "portfolio": 123.37,
+      "SPY": 114.08
+    },
+    {
+      "date": "2026-08-28",
+      "portfolio": 121.6,
+      "SPY": 113.82
+    },
+    {
+      "date": "2026-08-31",
+      "portfolio": 121.88,
+      "SPY": 113.48
+    },
+    {
+      "date": "2026-09-01",
+      "portfolio": 119.93,
+      "SPY": 112.7
+    },
+    {
+      "date": "2026-09-02",
+      "portfolio": 121.16,
+      "SPY": 113.2
+    },
+    {
+      "date": "2026-09-03",
+      "portfolio": 121.82,
+      "SPY": 114.39
+    },
+    {
+      "date": "2026-09-04",
+      "portfolio": 123.59,
+      "SPY": 113.95
+    },
+    {
+      "date": "2026-09-08",
+      "portfolio": 123.57,
+      "SPY": 113.32
+    },
+    {
+      "date": "2026-09-09",
+      "portfolio": 124.65,
+      "SPY": 112.79
+    },
+    {
+      "date": "2026-09-10",
+      "portfolio": 122.36,
+      "SPY": 112.12
+    },
+    {
+      "date": "2026-09-11",
+      "portfolio": 123.09,
+      "SPY": 113.07
+    },
+    {
+      "date": "2026-09-14",
+      "portfolio": 120.3,
+      "SPY": 112.57
+    },
+    {
+      "date": "2026-09-15",
+      "portfolio": 120.37,
+      "SPY": 112.05
+    },
+    {
+      "date": "2026-09-16",
+      "portfolio": 120.44,
+      "SPY": 111.56
+    },
+    {
+      "date": "2026-09-17",
+      "portfolio": 122.83,
+      "SPY": 112.82
+    },
+    {
+      "date": "2026-09-18",
+      "portfolio": 124.01,
+      "SPY": 112.97
+    },
+    {
+      "date": "2026-09-21",
+      "portfolio": 125.34,
+      "SPY": 114.72
+    },
+    {
+      "date": "2026-09-22",
+      "portfolio": 126.63,
+      "SPY": 114.7
+    },
+    {
+      "date": "2026-09-23",
+      "portfolio": 124.83,
+      "SPY": 113.88
+    },
+    {
+      "date": "2026-09-24",
+      "portfolio": 123.46,
+      "SPY": 113.78
+    },
+    {
+      "date": "2026-09-25",
+      "portfolio": 124.74,
+      "SPY": 114.4
+    },
+    {
+      "date": "2026-09-28",
+      "portfolio": 122.82,
+      "SPY": 113.55
+    },
+    {
+      "date": "2026-09-29",
+      "portfolio": 123.07,
+      "SPY": 113.34
+    },
+    {
+      "date": "2026-09-30",
+      "portfolio": 122.88,
+      "SPY": 113.11
+    },
+    {
+      "date": "2026-10-01",
+      "portfolio": 124.91,
+      "SPY": 113.31
+    },
+    {
+      "date": "2026-10-02",
+      "portfolio": 126.36,
+      "SPY": 114.15
+    },
+    {
+      "date": "2026-10-05",
+      "portfolio": 127.64,
+      "SPY": 114.92
+    },
+    {
+      "date": "2026-10-06",
+      "portfolio": 126.21,
+      "SPY": 115.55
+    },
+    {
+      "date": "2026-10-07",
+      "portfolio": 124.92,
+      "SPY": 115.27
+    },
+    {
+      "date": "2026-10-08",
+      "portfolio": 123.05,
+      "SPY": 114.78
+    },
+    {
+      "date": "2026-10-09",
+      "portfolio": 122.96,
+      "SPY": 115.47
+    },
+    {
+      "date": "2026-10-12",
+      "portfolio": 121.51,
+      "SPY": 115.4
+    },
+    {
+      "date": "2026-10-13",
+      "portfolio": 120.79,
+      "SPY": 115.39
+    },
+    {
+      "date": "2026-10-14",
+      "portfolio": 118.27,
+      "SPY": 114.14
+    },
+    {
+      "date": "2026-10-15",
+      "portfolio": 118.29,
+      "SPY": 114.47
+    },
+    {
+      "date": "2026-10-16",
+      "portfolio": 116.1,
+      "SPY": 113.2
+    },
+    {
+      "date": "2026-10-19",
+      "portfolio": 118.23,
+      "SPY": 113.68
+    },
+    {
+      "date": "2026-10-20",
+      "portfolio": 117.96,
+      "SPY": 114.06
+    },
+    {
+      "date": "2026-10-21",
+      "portfolio": 119.28,
+      "SPY": 114.66
+    },
+    {
+      "date": "2026-10-22",
+      "portfolio": 116.06,
+      "SPY": 113.3
+    },
+    {
+      "date": "2026-10-23",
+      "portfolio": 115.84,
+      "SPY": 112.71
+    },
+    {
+      "date": "2026-10-26",
+      "portfolio": 117.78,
+      "SPY": 113.51
+    },
+    {
+      "date": "2026-10-27",
+      "portfolio": 118.28,
+      "SPY": 114.15
+    },
+    {
+      "date": "2026-10-28",
+      "portfolio": 120.81,
+      "SPY": 114.54
+    },
+    {
+      "date": "2026-10-29",
+      "portfolio": 120.37,
+      "SPY": 114.11
+    },
+    {
+      "date": "2026-10-30",
+      "portfolio": 116.89,
+      "SPY": 112.08
+    },
+    {
+      "date": "2026-11-02",
+      "portfolio": 116.18,
+      "SPY": 111.55
+    },
+    {
+      "date": "2026-11-03",
+      "portfolio": 116.91,
+      "SPY": 111.88
+    },
+    {
+      "date": "2026-11-04",
+      "portfolio": 116.49,
+      "SPY": 113.73
+    },
+    {
+      "date": "2026-11-05",
+      "portfolio": 108.69,
+      "SPY": 108.71
+    },
+    {
+      "date": "2026-11-06",
+      "portfolio": 108.78,
+      "SPY": 109.05
+    },
+    {
+      "date": "2026-11-09",
+      "portfolio": 109.82,
+      "SPY": 111.63
+    },
+    {
+      "date": "2026-11-10",
+      "portfolio": 107.42,
+      "SPY": 111.22
+    },
+    {
+      "date": "2026-11-11",
+      "portfolio": 110.5,
+      "SPY": 112.69
+    },
+    {
+      "date": "2026-11-12",
+      "portfolio": 108.84,
+      "SPY": 112.29
+    },
+    {
+      "date": "2026-11-13",
+      "portfolio": 107.81,
+      "SPY": 111.88
+    },
+    {
+      "date": "2026-11-16",
+      "portfolio": 104.29,
+      "SPY": 109.74
+    },
+    {
+      "date": "2026-11-17",
+      "portfolio": 103.02,
       "SPY": 108.63
     },
     {
+      "date": "2026-11-18",
+      "portfolio": 102.65,
+      "SPY": 108.3
+    },
+    {
+      "date": "2026-11-19",
+      "portfolio": 100.2,
+      "SPY": 106.17
+    },
+    {
+      "date": "2026-11-20",
+      "portfolio": 93.54,
+      "SPY": 102.31
+    },
+    {
+      "date": "2026-11-23",
+      "portfolio": 102.73,
+      "SPY": 107.12
+    },
+    {
+      "date": "2026-11-24",
+      "portfolio": 99.19,
+      "SPY": 106.6
+    },
+    {
+      "date": "2026-11-25",
+      "portfolio": 98.41,
+      "SPY": 106.29
+    },
+    {
+      "date": "2026-11-27",
+      "portfolio": 100.47,
+      "SPY": 108.02
+    },
+    {
+      "date": "2026-11-30",
+      "portfolio": 101.91,
+      "SPY": 108.7
+    },
+    {
+      "date": "2026-12-01",
+      "portfolio": 103.93,
+      "SPY": 109.61
+    },
+    {
+      "date": "2026-12-02",
+      "portfolio": 103.63,
+      "SPY": 109.58
+    },
+    {
+      "date": "2026-12-03",
+      "portfolio": 104.93,
+      "SPY": 109.63
+    },
+    {
+      "date": "2026-12-04",
+      "portfolio": 102.28,
+      "SPY": 107.98
+    },
+    {
+      "date": "2026-12-07",
+      "portfolio": 99.72,
+      "SPY": 106.95
+    },
+    {
+      "date": "2026-12-08",
+      "portfolio": 99.53,
+      "SPY": 107.43
+    },
+    {
+      "date": "2026-12-09",
+      "portfolio": 100.88,
+      "SPY": 107.49
+    },
+    {
+      "date": "2026-12-10",
+      "portfolio": 96.64,
+      "SPY": 104.34
+    },
+    {
+      "date": "2026-12-11",
+      "portfolio": 97.58,
+      "SPY": 104.6
+    },
+    {
+      "date": "2026-12-14",
+      "portfolio": 96.1,
+      "SPY": 103.44
+    },
+    {
+      "date": "2026-12-15",
+      "portfolio": 94.52,
+      "SPY": 102.12
+    },
+    {
+      "date": "2026-12-16",
+      "portfolio": 97.38,
+      "SPY": 103.25
+    },
+    {
+      "date": "2026-12-17",
+      "portfolio": 101.81,
+      "SPY": 106.66
+    },
+    {
+      "date": "2026-12-18",
+      "portfolio": 102.61,
+      "SPY": 108.23
+    },
+    {
+      "date": "2026-12-21",
+      "portfolio": 102.27,
+      "SPY": 108.84
+    },
+    {
+      "date": "2026-12-22",
+      "portfolio": 100.87,
+      "SPY": 108.43
+    },
+    {
       "date": "2026-12-23",
-      "portfolio": 101.72,
-      "SPY": 109.48
+      "portfolio": 102.26,
+      "SPY": 109.28
     },
     {
       "date": "2026-12-24",
-      "portfolio": 101.83,
-      "SPY": 110.35
+      "portfolio": 102.37,
+      "SPY": 110.14
     },
     {
       "date": "2026-12-28",
-      "portfolio": 101.33,
-      "SPY": 110.1
+      "portfolio": 101.87,
+      "SPY": 109.9
     },
     {
       "date": "2026-12-29",
-      "portfolio": 100.31,
-      "SPY": 109.76
+      "portfolio": 100.85,
+      "SPY": 109.55
+    },
+    {
+      "date": "2026-12-30",
+      "portfolio": 99.7,
+      "SPY": 108.56
     }
   ]
 }
